@@ -9,12 +9,12 @@ import Button from "~/components/Button";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Procureiq Login/Sign Up" },
+    { title: "Procureiq Sign in" },
     { name: "description", content: "Sign up/ Login" },
   ];
 }
 
-export default function AuthIndex() {
+export default function SignIn() {
   const {
     register,
     handleSubmit,
@@ -61,7 +61,7 @@ export default function AuthIndex() {
           <Button>Login</Button>
           <p className="text-sm text-center text-gray-600">
             Not a member?{" "}
-            <Link to="#" className="text-blue-400">
+            <Link to="/signup" className="text-blue-400">
               Sign up
             </Link>
           </p>
